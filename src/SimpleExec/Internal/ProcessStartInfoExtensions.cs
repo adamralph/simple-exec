@@ -5,7 +5,7 @@ namespace SimpleExec.Internal;
 
 internal static class ProcessStartInfoExtensions
 {
-    public static ProcessStartInfo Create(
+    internal static ProcessStartInfo Create(
         string name,
         string args,
         IEnumerable<string> argList,
