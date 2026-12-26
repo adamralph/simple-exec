@@ -163,6 +163,6 @@ public static class EchoingCommands
     {
         private static readonly Lazy<TextWriter> LazyOut = new(() => new StringWriter());
 
-        public static TextWriter Out => LazyOut.Value;
+        internal static TextWriter Out => LazyOut.Value;
     }
 }

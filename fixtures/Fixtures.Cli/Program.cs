@@ -4,7 +4,7 @@ namespace Fixtures.Cli;
 
 internal static class Program
 {
-    public static int Main(string[] args)
+    internal static int Main(string[] args)
     {
         if (args.Contains("unicode"))
         {
