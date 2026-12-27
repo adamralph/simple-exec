@@ -5,38 +5,41 @@ namespace SimpleExec.Internal;
 
 internal static class ProcessStartInfoExtensions
 {
-    internal static ProcessStartInfo Create(
-        string name,
-        string args,
-        IEnumerable<string> argList,
-        string workingDirectory,
-        Action<IDictionary<string, string?>> configureEnvironment,
-        Encoding? encoding,
-        bool createNoWindow,
-        bool redirectStandardStreams)
+    extension(ProcessStartInfo)
     {
-        var startInfo = new ProcessStartInfo
+        internal static ProcessStartInfo Create(
+            string name,
+            string args,
+            IEnumerable<string> argList,
+            string workingDirectory,
+            Action<IDictionary<string, string?>> configureEnvironment,
+            Encoding? encoding,
+            bool createNoWindow,
+            bool redirectStandardStreams)
         {
-            FileName = name,
-            Arguments = args,
-            WorkingDirectory = workingDirectory,
-            StandardErrorEncoding = encoding,
-            StandardInputEncoding = encoding,
-            StandardOutputEncoding = encoding,
-            CreateNoWindow = createNoWindow,
-            RedirectStandardError = redirectStandardStreams,
-            RedirectStandardInput = redirectStandardStreams,
-            RedirectStandardOutput = redirectStandardStreams,
-            UseShellExecute = false,
-        };
+            var startInfo = new ProcessStartInfo
+            {
+                FileName = name,
+                Arguments = args,
+                WorkingDirectory = workingDirectory,
+                StandardErrorEncoding = encoding,
+                StandardInputEncoding = encoding,
+                StandardOutputEncoding = encoding,
+                CreateNoWindow = createNoWindow,
+                RedirectStandardError = redirectStandardStreams,
+                RedirectStandardInput = redirectStandardStreams,
+                RedirectStandardOutput = redirectStandardStreams,
+                UseShellExecute = false,
+            };
 
-        foreach (var arg in argList)
-        {
-            startInfo.ArgumentList.Add(arg);
+            foreach (var arg in argList)
+            {
+                startInfo.ArgumentList.Add(arg);
+            }
+
+            configureEnvironment(startInfo.Environment);
+
+            return startInfo;
         }
-
-        configureEnvironment(startInfo.Environment);
-
-        return startInfo;
     }
 }
