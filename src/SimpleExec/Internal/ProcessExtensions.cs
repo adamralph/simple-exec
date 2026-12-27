@@ -7,7 +7,7 @@ namespace SimpleExec.Internal;
 
 internal static class ProcessExtensions
 {
-    public static void Run(this Process process,
+    internal static void Run(this Process process,
         IEnumerable<string> secrets,
         string echoPrefix,
         bool noEcho,
@@ -41,7 +41,7 @@ internal static class ProcessExtensions
         }
     }
 
-    public static async Task RunAsync(this Process process,
+    internal static async Task RunAsync(this Process process,
         IEnumerable<string> secrets,
         string echoPrefix,
         bool noEcho,
