@@ -55,7 +55,7 @@ public static class Command
         bool cancellationIgnoresProcessTree = false,
         bool createNoWindow = false,
         Ct ct = default) =>
-        ProcessStartInfoExtensions
+        ProcessStartInfo
             .Create(
                 Resolve(Validate(name)),
                 args,
@@ -112,7 +112,7 @@ public static class Command
         bool cancellationIgnoresProcessTree = false,
         bool createNoWindow = false,
         Ct ct = default) =>
-        ProcessStartInfoExtensions
+        ProcessStartInfo
             .Create(
                 Resolve(Validate(name)),
                 "",
@@ -191,7 +191,7 @@ public static class Command
         bool cancellationIgnoresProcessTree = false,
         bool createNoWindow = false,
         Ct ct = default) =>
-        ProcessStartInfoExtensions
+        ProcessStartInfo
             .Create(
                 Resolve(Validate(name)),
                 args,
@@ -249,7 +249,7 @@ public static class Command
         bool cancellationIgnoresProcessTree = false,
         bool createNoWindow = false,
         Ct ct = default) =>
-        ProcessStartInfoExtensions
+        ProcessStartInfo
             .Create(
                 Resolve(Validate(name)),
                 "",
@@ -324,7 +324,7 @@ public static class Command
         string? standardInput = null,
         bool cancellationIgnoresProcessTree = false,
         Ct ct = default) =>
-        ProcessStartInfoExtensions
+        ProcessStartInfo
             .Create(
                 Resolve(Validate(name)),
                 args,
@@ -380,7 +380,7 @@ public static class Command
         string? standardInput = null,
         bool cancellationIgnoresProcessTree = false,
         Ct ct = default) =>
-        ProcessStartInfoExtensions
+        ProcessStartInfo
             .Create(
                 Resolve(Validate(name)),
                 "",
