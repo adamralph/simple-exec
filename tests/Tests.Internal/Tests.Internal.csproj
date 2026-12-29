@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="../../fixtures/Fixtures/Fixtures.csproj" />
+    <ProjectReference Include="../../src/SimpleExec/SimpleExec.csproj" />
+  </ItemGroup>
+
+</Project>

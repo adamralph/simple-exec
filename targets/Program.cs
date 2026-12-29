@@ -7,10 +7,12 @@ Target("format", dependsOn: ["restore"], () => RunAsync("dotnet", "format --veri
 
 Target("build", dependsOn: ["restore"], () => RunAsync("dotnet", "build --configuration Release --no-restore"));
 
-Target("test", dependsOn: ["build"], () => RunAsync("dotnet", "test --configuration Release --no-build"));
+Target("test-internal", dependsOn: ["build"], () => RunAsync("dotnet", "test --project ./tests/Tests.Internal --configuration Release --no-build"));
+
+Target("test", dependsOn: ["build"], () => RunAsync("dotnet", "test --project ./tests/Tests --configuration Release --no-build"));
 
 Target("pack", dependsOn: ["build"], () => RunAsync("dotnet", "pack --configuration Release --output artifacts --no-build"));
 
-Target("default", dependsOn: ["format", "test", "pack"]);
+Target("default", dependsOn: ["format", "test-internal", "test", "pack"]);
 
 await RunTargetsAndExitAsync(args, ex => ex.GetType() == ExitCodeExceptionType);
