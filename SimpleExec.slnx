@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/fixtures/">
+    <Project Path="fixtures/Fixtures/Fixtures.csproj" />
     <Project Path="fixtures/Fixtures.Cli/Fixtures.Cli.csproj" />
     <Project Path="fixtures/Fixtures.Xunit/Fixtures.Xunit.csproj" />
   </Folder>
@@ -7,6 +8,7 @@
     <Project Path="src/SimpleExec/SimpleExec.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/Tests.Internal/Tests.Internal.csproj" />
     <Project Path="tests/Tests/Tests.csproj" />
   </Folder>
   <Project Path="targets/Targets.csproj" />
