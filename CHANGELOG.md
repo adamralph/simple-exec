@@ -4,7 +4,7 @@
 
 ### Enhancements
 
-- [#935: **[BREAKING]** Target .NET 11 and remove .NET 8 and .NET 9 targets](https://github.com/adamralph/simple-exec/pull/935)
+- [#935: Target .NET 11 and remove .NET 8 and .NET 9 targets](https://github.com/adamralph/simple-exec/pull/935)
 
 ### Other
 
