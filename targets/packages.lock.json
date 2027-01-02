@@ -4,9 +4,9 @@
     "net11.0": {
       "Bullseye": {
         "type": "Direct",
-        "requested": "[6.3.0, )",
-        "resolved": "6.3.0",
-        "contentHash": "yK14DF1aGvyGxIDFwApU1+YJcnXRmuVhGdz7js7eVTBnLvl/4rg20jb43YDhFvifcx7tRD4iOzF6ykoLdvWNfw=="
+        "requested": "[7.0.0-alpha.1, )",
+        "resolved": "7.0.0-alpha.1",
+        "contentHash": "T7ICQMD/wkD+5w7+YDuP4d3c7X+DEaiPSTosafE7RrJmUcBrF+gIhOE8Kbxey24S2TViLLTJoIUPbYZL1h3yJA=="
       },
       "Enamel": {
         "type": "Direct",
